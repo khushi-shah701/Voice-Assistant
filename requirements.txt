@@ -1,0 +1,10 @@
+SpeechRecognition>=3.10
+edge-tts>=6.1.0
+pygame>=2.5
+sounddevice>=0.4.6
+numpy>=1.26
+scipy>=1.11
+vosk>=0.3.45
+python-dotenv>=1.0
+requests>=2.32
+pydantic>=2.7
